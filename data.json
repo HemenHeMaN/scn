@@ -1,6 +1,20 @@
 {
-    "last_updated": "29.11.2026 14:00",
+    "last_updated": "29.11.2026 15:00",
     "categories": {
+        "Der Promihof": [
+            {
+                "title": "Der.Promihof.S02E11.german.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/der-promihof-s02e11-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/9c04f9da61c3a0fddfd09b894bbb7b9f/Der.Promihof.S02E11.german.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "29.11.2026 13:51"
+            },
+            {
+                "title": "Der.Promihof.S02E12.german.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/der-promihof-s02e12-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/8d48b7e8476bd8b2e523b1be71e9f8eb/Der.Promihof.S02E12.german.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "29.11.2026 13:43"
+            }
+        ],
         "Das Große Promi Büßen": [
             {
                 "title": "Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON",
@@ -41,7 +55,6 @@
         "CoupleChallenge": [],
         "Temptation Island": [],
         "Sommerhaus": [],
-        "Der Promihof": [],
         "Prominent Getrennt": [],
         "Die Verräter": [],
         "Ich bin ein Star": [],
