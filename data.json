@@ -1,6 +1,32 @@
 {
-    "last_updated": "02.12.2026 12:01",
+    "last_updated": "02.12.2026 12:08",
     "categories": {
+        "Forsthaus Rampensau": [
+            {
+                "title": "Forsthaus.Rampensau.Germany.S04E04.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e04-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/4e5c2128fc52ec7f42afdd23d17a4f1c/Forsthaus.Rampensau.Germany.S04E04.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "30.11.2026 00:54"
+            },
+            {
+                "title": "Forsthaus.Rampensau.Germany.S04E03.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e03-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/058cc99e9079e154bee7219baf895671/Forsthaus.Rampensau.Germany.S04E03.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "30.11.2026 00:50"
+            },
+            {
+                "title": "Forsthaus.Rampensau.Germany.S04E02.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e02-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/24c84cdb341861e7074d9c34d912abd9/Forsthaus.Rampensau.Germany.S04E02.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "30.11.2026 00:47"
+            },
+            {
+                "title": "Forsthaus.Rampensau.Germany.S04E01.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e01-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/ad443c156e9fc5f0e02e426399567795/Forsthaus.Rampensau.Germany.S04E01.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "30.11.2026 00:45"
+            }
+        ],
         "Der Promihof": [
             {
                 "title": "Der.Promihof.S02E11.german.1080p.WEB.H264-SunDry",
@@ -60,7 +86,6 @@
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
-        "Reality Queens": [],
-        "Forsthaus Rampensau": []
+        "Reality Queens": []
     }
 }
