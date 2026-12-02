@@ -1,13 +1,7 @@
 {
-    "last_updated": "02.12.2026 19:15",
+    "last_updated": "02.12.2026 20:10",
     "categories": {
         "Forsthaus Rampensau": [
-            {
-                "title": "Forsthaus.Rampensau.S05E09.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/forsthaus-rampensau-s05e09-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/3fb6632a18f860fb0847c0e60044d85a/Forsthaus.Rampensau.S05E09.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "02.12.2026 14:16"
-            },
             {
                 "title": "Forsthaus.Rampensau.Germany.S04E04.GERMAN.1080p.WEB.H264-SunDry",
                 "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e04-german-1080p-web-h264-sundry/",
@@ -92,6 +86,7 @@
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
-        "Reality Queens": []
+        "Reality Queens": [],
+        "Reality Backpackers": []
     }
 }
