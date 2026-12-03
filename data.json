@@ -1,6 +1,34 @@
 {
-    "last_updated": "03.12.2026 16:00",
+    "last_updated": "03.12.2026 17:01",
     "categories": {
+        "Temptation Island": [
+            {
+                "title": "Temptation.Island.VIP.S07E08.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/temptation-island-vip-s07e08-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/a9432c5f75c3d48f507d1101a25192a4/Temptation.Island.VIP.S07E08.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "03.12.2026 15:21"
+            }
+        ],
+        "Das Große Promi Büßen": [
+            {
+                "title": "Das.grosse.Promi.Buessen.S05E13.German.1080p.WEB.h264-TVNATiON",
+                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e13-german-1080p-web-h264-tvnation/",
+                "multiup": "https://multiup.io/download/023a490606b2793d0c7c777a4e3093bd/Das.grosse.Promi.Buessen.S05E13.German.1080p.WEB.h264-TVNATiON.mkv",
+                "datetime": "03.12.2026 13:30"
+            },
+            {
+                "title": "Das.grosse.Promi.Buessen.S05E14.German.1080p.WEB.h264-TVNATiON",
+                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e14-german-1080p-web-h264-tvnation/",
+                "multiup": "https://multiup.io/download/18e02d6dbee7e1cc211b0495615eb9d8/Das.grosse.Promi.Buessen.S05E14.German.1080p.WEB.h264-TVNATiON.mkv",
+                "datetime": "03.12.2026 13:24"
+            },
+            {
+                "title": "Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON",
+                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e12-german-1080p-web-h264-tvnation/",
+                "multiup": "https://multiup.io/download/b4cb02b52e43e34ce7c93e18ef544a47/Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON.mkv",
+                "datetime": "29.11.2026 01:36"
+            }
+        ],
         "Forsthaus Rampensau": [
             {
                 "title": "Forsthaus.Rampensau.Germany.S04E04.GERMAN.1080p.WEB.H264-SunDry",
@@ -41,18 +69,9 @@
                 "datetime": "29.11.2026 13:43"
             }
         ],
-        "Das Große Promi Büßen": [
-            {
-                "title": "Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e12-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/b4cb02b52e43e34ce7c93e18ef544a47/Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "29.11.2026 01:36"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
-        "Temptation Island": [],
         "Sommerhaus": [],
         "Prominent Getrennt": [],
         "Prominent Verwandt": [],
