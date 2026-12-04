@@ -1,5 +1,5 @@
 {
-    "last_updated": "04.12.2026 00:01",
+    "last_updated": "04.12.2026 01:01",
     "categories": {
         "Temptation Island": [
             {
@@ -21,12 +21,6 @@
                 "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e14-german-1080p-web-h264-tvnation/",
                 "multiup": "https://multiup.io/download/18e02d6dbee7e1cc211b0495615eb9d8/Das.grosse.Promi.Buessen.S05E14.German.1080p.WEB.h264-TVNATiON.mkv",
                 "datetime": "03.12.2026 13:24"
-            },
-            {
-                "title": "Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e12-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/b4cb02b52e43e34ce7c93e18ef544a47/Das.grosse.Promi.Buessen.S05E12.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "29.11.2026 01:36"
             }
         ],
         "Forsthaus Rampensau": [
@@ -55,24 +49,11 @@
                 "datetime": "30.11.2026 00:45"
             }
         ],
-        "Der Promihof": [
-            {
-                "title": "Der.Promihof.S02E11.german.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/der-promihof-s02e11-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/9c04f9da61c3a0fddfd09b894bbb7b9f/Der.Promihof.S02E11.german.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "29.11.2026 13:51"
-            },
-            {
-                "title": "Der.Promihof.S02E12.german.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/der-promihof-s02e12-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/8d48b7e8476bd8b2e523b1be71e9f8eb/Der.Promihof.S02E12.german.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "29.11.2026 13:43"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
         "Sommerhaus": [],
+        "Der Promihof": [],
         "Prominent Getrennt": [],
         "Prominent Verwandt": [],
         "Die Verräter": [],
