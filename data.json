@@ -1,6 +1,22 @@
 {
-    "last_updated": "12.12.2026 08:00",
+    "last_updated": "12.12.2026 09:00",
     "categories": {
+        "Prominent Verwandt": [
+            {
+                "title": "Prominent.verwandt.S01E05.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/prominent-verwandt-s01e05-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/45522162b1c18ab4757c7df4c1612551/Prominent.verwandt.S01E05.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "12.12.2026 02:50"
+            }
+        ],
+        "Temptation Island": [
+            {
+                "title": "Temptation.Island.VIP.S07E09.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/temptation-island-vip-s07e09-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/94b4d52f0150dae4f6f856750704c9ed/Temptation.Island.VIP.S07E09.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "11.12.2026 22:06"
+            }
+        ],
         "Reality Backpackers": [
             {
                 "title": "Reality.Backpackers.S03E17.German.1080p.WEB.h264-TVNATiON",
@@ -33,33 +49,18 @@
                 "datetime": "10.12.2026 02:38"
             }
         ],
-        "Forsthaus Rampensau": [
-            {
-                "title": "Forsthaus.Rampensau.Germany.S04E06.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e06-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/1a063eab584098050f99d2152f4ce6cd/Forsthaus.Rampensau.Germany.S04E06.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "07.12.2026 04:42"
-            },
-            {
-                "title": "Forsthaus.Rampensau.Germany.S04E05.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e05-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/1ddbdc87653e2a13cfaaa0e0d9b42fd7/Forsthaus.Rampensau.Germany.S04E05.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "07.12.2026 04:39"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
-        "Temptation Island": [],
         "Sommerhaus": [],
         "Der Promihof": [],
         "Prominent Getrennt": [],
-        "Prominent Verwandt": [],
         "Die Verräter": [],
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
         "Reality Queens": [],
-        "Das Große Promi Büßen": []
+        "Das Große Promi Büßen": [],
+        "Forsthaus Rampensau": []
     }
 }
