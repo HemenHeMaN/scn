@@ -1,6 +1,20 @@
 {
-    "last_updated": "14.12.2026 16:00",
+    "last_updated": "14.12.2026 17:01",
     "categories": {
+        "Der Promihof": [
+            {
+                "title": "Der.Promihof.S02E16.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/der-promihof-s02e16-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/7544f98ac0c1b0788a85e59d10ba4859/Der.Promihof.S02E16.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "14.12.2026 12:34"
+            },
+            {
+                "title": "Der.Promihof.S02E15.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/der-promihof-s02e15-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/0cf528def53ecdfa2bb507fe81667341/Der.Promihof.S02E15.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "14.12.2026 12:25"
+            }
+        ],
         "Reality Backpackers": [
             {
                 "title": "Reality.Backpackers.S04E02.GERMAN.1080p.WEB.H264-SunDry",
@@ -67,7 +81,6 @@
         "Love Island": [],
         "CoupleChallenge": [],
         "Sommerhaus": [],
-        "Der Promihof": [],
         "Prominent Getrennt": [],
         "Die Verräter": [],
         "Ich bin ein Star": [],
