@@ -1,6 +1,20 @@
 {
-    "last_updated": "15.12.2026 10:00",
+    "last_updated": "15.12.2026 11:00",
     "categories": {
+        "Forsthaus Rampensau": [
+            {
+                "title": "Forsthaus.Rampensau.Germany.S04E08.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e08-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/bb5a859d1a24388cf31a244c89fbf074/Forsthaus.Rampensau.Germany.S04E08.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "15.12.2026 09:12"
+            },
+            {
+                "title": "Forsthaus.Rampensau.Germany.S04E07.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e07-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/6441766842d76ac5691d55c8ca602756/Forsthaus.Rampensau.Germany.S04E07.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "15.12.2026 09:09"
+            }
+        ],
         "Der Promihof": [
             {
                 "title": "Der.Promihof.S02E16.GERMAN.1080p.WEB.H264-SunDry",
@@ -68,7 +82,6 @@
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
-        "Reality Queens": [],
-        "Forsthaus Rampensau": []
+        "Reality Queens": []
     }
 }
