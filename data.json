@@ -1,5 +1,5 @@
 {
-    "last_updated": "18.12.2026 01:00",
+    "last_updated": "18.12.2026 07:00",
     "categories": {
         "Forsthaus Rampensau": [
             {
@@ -43,20 +43,6 @@
                 "datetime": "14.12.2026 01:32"
             }
         ],
-        "Das Große Promi Büßen": [
-            {
-                "title": "Das.grosse.Promi.Buessen.S05E15.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e15-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/98497a85fb77cf4e38832c13fbbfe486/Das.grosse.Promi.Buessen.S05E15.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "13.12.2026 11:30"
-            },
-            {
-                "title": "Das.grosse.Promi.Buessen.S05E16.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e16-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/f5348177cf5821129a22fe963beb7976/Das.grosse.Promi.Buessen.S05E16.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "13.12.2026 11:20"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
@@ -68,6 +54,7 @@
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
-        "Reality Queens": []
+        "Reality Queens": [],
+        "Das Große Promi Büßen": []
     }
 }
