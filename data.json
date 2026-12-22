@@ -1,6 +1,20 @@
 {
-    "last_updated": "22.12.2026 23:00",
+    "last_updated": "23.12.2026 00:01",
     "categories": {
+        "Temptation Island": [
+            {
+                "title": "Temptation.Island.VIP.S07E11.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/temptation-island-vip-s07e11-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/f88a243e71156befd2437a9723306eff/Temptation.Island.VIP.S07E11.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "22.12.2026 22:02"
+            },
+            {
+                "title": "Temptation.Island.VIP.S07E10.GERMAN.1080p.WEB.H264.iNTERNAL-SunDry",
+                "link": "https://scnlog.me/foreign/temptation-island-vip-s07e10-german-1080p-web-h264-internal-sundry/",
+                "multiup": "https://multiup.io/download/01f8ee569fcafd1d0d03ef8194e7fc30/Temptation.Island.VIP.S07E10.GERMAN.1080p.WEB.H264.iNTERNAL-SunDry.mkv",
+                "datetime": "18.12.2026 15:53"
+            }
+        ],
         "Forsthaus Rampensau": [
             {
                 "title": "Forsthaus.Rampensau.Germany.S04E10.GERMAN.1080p.WEB.H264-SunDry",
@@ -51,14 +65,6 @@
                 "link": "https://scnlog.me/foreign/prominent-verwandt-s01e06-german-1080p-web-h264-sundry/",
                 "multiup": "https://multiup.io/download/1ee46dfe4b842a550922913949f037d9/Prominent.verwandt.S01E06.GERMAN.1080p.WEB.H264-SunDry.mkv",
                 "datetime": "19.12.2026 02:40"
-            }
-        ],
-        "Temptation Island": [
-            {
-                "title": "Temptation.Island.VIP.S07E10.GERMAN.1080p.WEB.H264.iNTERNAL-SunDry",
-                "link": "https://scnlog.me/foreign/temptation-island-vip-s07e10-german-1080p-web-h264-internal-sundry/",
-                "multiup": "https://multiup.io/download/01f8ee569fcafd1d0d03ef8194e7fc30/Temptation.Island.VIP.S07E10.GERMAN.1080p.WEB.H264.iNTERNAL-SunDry.mkv",
-                "datetime": "18.12.2026 15:53"
             }
         ],
         "Are You The One": [],
