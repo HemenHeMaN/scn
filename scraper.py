@@ -9,6 +9,7 @@ import cloudscraper
 MAX_ITEMS = 5
 DATA_FILE = "data.json"
 SHOWS_FILE = "shows.txt"
+TIME_OFFSET_HOURS = 1
 
 # Shows dynamisch aus der shows.txt einlesen
 URLS = {}
@@ -53,8 +54,8 @@ def parse_scnlog_datetime(date_str, time_str):
     try:
         clean_date = re.sub(r"(\d+)(st|nd|rd|th)", r"\1", date_str)
         full_str = f"{clean_date} {time_str}"
-        # Exakte Uhrzeit von der Seite ohne Zeitzonen-Umrechnung übernehmen
-        return datetime.strptime(full_str.strip(), "%B %d, %Y %H:%M")
+        dt = datetime.strptime(full_str.strip(), "%B %d, %Y %H:%M")
+        return dt + timedelta(hours=TIME_OFFSET_HOURS)
     except Exception:
         return None
 
