@@ -10,9 +10,6 @@ MAX_ITEMS = 5
 DATA_FILE = "data.json"
 SHOWS_FILE = "shows.txt"
 
-BERLIN_TZ = ZoneInfo("Europe/Berlin")
-SOURCE_TZ = ZoneInfo("UTC")  # Falls die Quelle doch schon Berliner Zeit liefert, hier auf BERLIN_TZ ändern
-
 # Shows dynamisch aus der shows.txt einlesen
 URLS = {}
 if os.path.exists(SHOWS_FILE):
@@ -56,15 +53,13 @@ def parse_scnlog_datetime(date_str, time_str):
     try:
         clean_date = re.sub(r"(\d+)(st|nd|rd|th)", r"\1", date_str)
         full_str = f"{clean_date} {time_str}"
-        dt_naive = datetime.strptime(full_str.strip(), "%B %d, %Y %H:%M")
-        dt_source = dt_naive.replace(tzinfo=SOURCE_TZ)
-        return dt_source.astimezone(BERLIN_TZ)
+        # Exakte Uhrzeit von der Seite ohne Zeitzonen-Umrechnung übernehmen
+        return datetime.strptime(full_str.strip(), "%B %d, %Y %H:%M")
     except Exception:
         return None
 
 
-berlin_now = datetime.now(BERLIN_TZ)
-cutoff_date = (berlin_now - timedelta(days=4)).replace(
+cutoff_date = (datetime.now() - timedelta(days=4)).replace(
     hour=0, minute=0, second=0, microsecond=0
 )
 
@@ -118,7 +113,7 @@ for category, url in URLS.items():
                 if dt and dt < cutoff_date:
                     continue
 
-                raw_dt = dt if dt else datetime.now(BERLIN_TZ)
+                raw_dt = dt if dt else datetime.now()
                 item_datetime_str = raw_dt.strftime("%d.%m.%Y %H:%M")
 
                 download_links = []
@@ -179,18 +174,16 @@ sorted_categories = dict(
         key=lambda item: (
             bool(item[1]),
             (
-                datetime.strptime(item[1][0]["datetime"], "%d.%m.%Y %H:%M").replace(
-                    tzinfo=BERLIN_TZ
-                )
+                datetime.strptime(item[1][0]["datetime"], "%d.%m.%Y %H:%M")
                 if item[1]
-                else datetime(1970, 1, 1, tzinfo=BERLIN_TZ)
+                else datetime(1970, 1, 1)
             ),
         ),
         reverse=True,
     )
 )
 
-berlin_now = datetime.now(BERLIN_TZ)
+berlin_now = datetime.now(ZoneInfo("Europe/Berlin"))
 output_structure = {
     "last_updated": berlin_now.strftime("%d.%m.%Y %H:%M"),
     "categories": sorted_categories,
