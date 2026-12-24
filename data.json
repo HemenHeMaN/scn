@@ -1,5 +1,5 @@
 {
-    "last_updated": "24.12.2026 00:00",
+    "last_updated": "24.12.2026 01:01",
     "categories": {
         "Das Große Promi Büßen": [
             {
@@ -31,51 +31,18 @@
                 "datetime": "20.12.2026 11:29"
             }
         ],
-        "Reality Backpackers": [
-            {
-                "title": "Reality.Backpackers.S04E04.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/reality-backpackers-s04e04-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/de26f29d517615a2777f3fcc3745af54/Reality.Backpackers.S04E04.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "19.12.2026 23:35"
-            },
-            {
-                "title": "Reality.Backpackers.S04E03.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/reality-backpackers-s04e03-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/c6bec1298809110b11853fee935eb2f6/Reality.Backpackers.S04E03.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "19.12.2026 23:30"
-            }
-        ],
-        "Der Promihof": [
-            {
-                "title": "Der.Promihof.S02E18.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/der-promihof-s02e18-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/8b45214f8e05e6140bcde47cc0f2a7e1/Der.Promihof.S02E18.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "19.12.2026 23:26"
-            },
-            {
-                "title": "Der.Promihof.S02E17.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/der-promihof-s02e17-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/3942bac6833e29dc174d0f9ae95e4fef/Der.Promihof.S02E17.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "19.12.2026 23:18"
-            }
-        ],
-        "Prominent Verwandt": [
-            {
-                "title": "Prominent.verwandt.S01E06.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/prominent-verwandt-s01e06-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/1ee46dfe4b842a550922913949f037d9/Prominent.verwandt.S01E06.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "19.12.2026 03:40"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
         "Sommerhaus": [],
+        "Der Promihof": [],
         "Prominent Getrennt": [],
+        "Prominent Verwandt": [],
         "Die Verräter": [],
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
-        "Reality Queens": []
+        "Reality Queens": [],
+        "Reality Backpackers": []
     }
 }
