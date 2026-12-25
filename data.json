@@ -1,18 +1,26 @@
 {
-    "last_updated": "25.12.2026 01:01",
+    "last_updated": "25.12.2026 07:00",
     "categories": {
+        "Der Promihof": [
+            {
+                "title": "Der.Promihof.S02E20.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/der-promihof-s02e20-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/2826de44d6de0adcbe970ab622b85bcf/Der.Promihof.S02E20.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "25.12.2026 04:37"
+            },
+            {
+                "title": "Der.Promihof.S02E19.GERMAN.1080p.WEB.H264-SunDry",
+                "link": "https://scnlog.me/foreign/der-promihof-s02e19-german-1080p-web-h264-sundry/",
+                "multiup": "https://multiup.io/download/062a46018ba8820d1f6b9119cbed4b4c/Der.Promihof.S02E19.GERMAN.1080p.WEB.H264-SunDry.mkv",
+                "datetime": "25.12.2026 04:22"
+            }
+        ],
         "Das Große Promi Büßen": [
             {
                 "title": "Das.grosse.Promi.Buessen.S05E18.German.1080p.WEB.h264-TVNATiON",
                 "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e18-german-1080p-web-h264-tvnation/",
                 "multiup": "https://multiup.io/download/c2d6a92ccbd86bba31186c6e0a08c92d/Das.grosse.Promi.Buessen.S05E18.German.1080p.WEB.h264-TVNATiON.mkv",
                 "datetime": "23.12.2026 15:41"
-            },
-            {
-                "title": "Das.grosse.Promi.Buessen.S05E17.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e17-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/662c93417163aeb7a601f6a1fc9133b9/Das.grosse.Promi.Buessen.S05E17.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "20.12.2026 04:37"
             }
         ],
         "Temptation Island": [
@@ -23,19 +31,10 @@
                 "datetime": "22.12.2026 23:02"
             }
         ],
-        "Forsthaus Rampensau": [
-            {
-                "title": "Forsthaus.Rampensau.Germany.S04E10.GERMAN.1080p.WEB.H264-SunDry",
-                "link": "https://scnlog.me/foreign/forsthaus-rampensau-germany-s04e10-german-1080p-web-h264-sundry/",
-                "multiup": "https://multiup.io/download/56b3bfc5cb381bdcbb4632beb9ef6209/Forsthaus.Rampensau.Germany.S04E10.GERMAN.1080p.WEB.H264-SunDry.mkv",
-                "datetime": "20.12.2026 11:29"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
         "Sommerhaus": [],
-        "Der Promihof": [],
         "Prominent Getrennt": [],
         "Prominent Verwandt": [],
         "Die Verräter": [],
@@ -43,6 +42,7 @@
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
         "Reality Queens": [],
+        "Forsthaus Rampensau": [],
         "Reality Backpackers": []
     }
 }
