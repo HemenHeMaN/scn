@@ -1,5 +1,5 @@
 {
-    "last_updated": "28.12.2026 07:00",
+    "last_updated": "28.12.2026 08:01",
     "categories": {
         "Reality Backpackers": [
             {
@@ -43,14 +43,6 @@
                 "datetime": "25.12.2026 04:22"
             }
         ],
-        "Das Große Promi Büßen": [
-            {
-                "title": "Das.grosse.Promi.Buessen.S05E18.German.1080p.WEB.h264-TVNATiON",
-                "link": "https://scnlog.me/foreign/das-grosse-promi-buessen-s05e18-german-1080p-web-h264-tvnation/",
-                "multiup": "https://multiup.io/download/c2d6a92ccbd86bba31186c6e0a08c92d/Das.grosse.Promi.Buessen.S05E18.German.1080p.WEB.h264-TVNATiON.mkv",
-                "datetime": "23.12.2026 15:41"
-            }
-        ],
         "Are You The One": [],
         "Love Island": [],
         "CoupleChallenge": [],
@@ -62,6 +54,7 @@
         "Ich bin ein Star": [],
         "Kampf der Realitystars": [],
         "Lets Dance german": [],
-        "Reality Queens": []
+        "Reality Queens": [],
+        "Das Große Promi Büßen": []
     }
 }
